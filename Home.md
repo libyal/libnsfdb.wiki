@@ -1,6 +1,6 @@
 Library and tools to access the Notes Storage Facility (NSF) database file format.
 
-Note that this project currently only focuses on the analysis of the format.
+**Note that this project currently only focuses on the analysis of the format.**
 
 Project information:
 * Status: experimental
