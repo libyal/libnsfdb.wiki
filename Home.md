@@ -1,4 +1,4 @@
-Library and tools to access the Notes Storage Facility (NSF) database file format.
+libnsfdb is a library to access the Notes Storage Facility (NSF) database file format.
 
 Note that this project currently only focuses on the analysis of the format.
 
