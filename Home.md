@@ -15,5 +15,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libnsfdb/wiki/Building)
 * [Downloads](https://github.com/libyal/libnsfdb/releases)
-* [Documentation](https://github.com/libyal/libnsfdb/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libnsfdb/tree/main/documentation)
 
